@@ -23,6 +23,9 @@ artifacts:
   certification/observations-2026-11-11.jsonl:
     method: unknown
     evidence: no authorship recorded
+  certification/observations-2026-12-25-own-account.jsonl:
+    method: unknown
+    evidence: no authorship recorded
   certification/status.yml:
     method: unknown
     evidence: no authorship recorded
@@ -33,53 +36,53 @@ artifacts:
     method: searched
     evidence: declared in the artifact
   collections/airwallex-authentication-api.opencollection.json:
-    method: derived
-    evidence: openapi/airwallex-authentication-api
+    method: unknown
+    evidence: no authorship recorded
   collections/airwallex-authentication-api.postman_collection.json:
-    method: derived
-    evidence: openapi/airwallex-authentication-api
+    method: unknown
+    evidence: no authorship recorded
   collections/airwallex-balances-api.opencollection.json:
-    method: derived
-    evidence: openapi/airwallex-balances-api
+    method: unknown
+    evidence: no authorship recorded
   collections/airwallex-balances-api.postman_collection.json:
-    method: derived
-    evidence: openapi/airwallex-balances-api
+    method: unknown
+    evidence: no authorship recorded
   collections/airwallex-beneficiaries-api.opencollection.json:
-    method: derived
-    evidence: openapi/airwallex-beneficiaries-api
+    method: unknown
+    evidence: no authorship recorded
   collections/airwallex-beneficiaries-api.postman_collection.json:
-    method: derived
-    evidence: openapi/airwallex-beneficiaries-api
+    method: unknown
+    evidence: no authorship recorded
   collections/airwallex-customers-api.opencollection.json:
-    method: derived
-    evidence: openapi/airwallex-customers-api
+    method: unknown
+    evidence: no authorship recorded
   collections/airwallex-customers-api.postman_collection.json:
-    method: derived
-    evidence: openapi/airwallex-customers-api
+    method: unknown
+    evidence: no authorship recorded
   collections/airwallex-payment-intents-api.opencollection.json:
-    method: derived
-    evidence: openapi/airwallex-payment-intents-api
+    method: unknown
+    evidence: no authorship recorded
   collections/airwallex-payment-intents-api.postman_collection.json:
-    method: derived
-    evidence: openapi/airwallex-payment-intents-api
+    method: unknown
+    evidence: no authorship recorded
   collections/airwallex-payouts-api.opencollection.json:
-    method: derived
-    evidence: openapi/airwallex-payouts-api
+    method: unknown
+    evidence: no authorship recorded
   collections/airwallex-payouts-api.postman_collection.json:
-    method: derived
-    evidence: openapi/airwallex-payouts-api
+    method: unknown
+    evidence: no authorship recorded
   collections/airwallex-refunds-api.opencollection.json:
-    method: derived
-    evidence: openapi/airwallex-refunds-api
+    method: unknown
+    evidence: no authorship recorded
   collections/airwallex-refunds-api.postman_collection.json:
-    method: derived
-    evidence: openapi/airwallex-refunds-api
+    method: unknown
+    evidence: no authorship recorded
   collections/airwallex-transfers-api.opencollection.json:
-    method: derived
-    evidence: openapi/airwallex-transfers-api
+    method: unknown
+    evidence: no authorship recorded
   collections/airwallex-transfers-api.postman_collection.json:
-    method: derived
-    evidence: openapi/airwallex-transfers-api
+    method: unknown
+    evidence: no authorship recorded
   collections/airwallex.opencollection.json:
     method: derived
     evidence: openapi/airwallex
@@ -149,11 +152,20 @@ artifacts:
   heartbeat/2026-12-18.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-12-25.yml:
+    method: unknown
+    evidence: no authorship recorded
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
   integrations/airwallex-integration-edges.yml:
     method: searched
+    evidence: declared in the artifact
+  json-ld/airwallex-agent-onboarding-faq.jsonld:
+    method: derived
+    evidence: declared in the artifact
+  json-ld/airwallex-agent-onboarding-howto.jsonld:
+    method: derived
     evidence: declared in the artifact
   json-ld/airwallex-context.jsonld:
     method: unknown
@@ -188,7 +200,7 @@ artifacts:
   kin/checks-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-12-12T092833.yml:
+  kin/checks-2026-12-21T140332.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -260,6 +272,12 @@ artifacts:
   kin/score-2026-12-12T092833.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-20T005209.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-21T140332.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/airwallex-lifecycle.yml:
     method: searched
     evidence: declared in the artifact
@@ -282,28 +300,320 @@ artifacts:
     method: harvested
     evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
       to the provider's source is unverified
-  openapi/airwallex-authentication-api-openapi.yml:
+  openapi/_original/fetch.json:
+    method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  openapi/airwallex-account-capability-account-capability-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
-  openapi/airwallex-balances-api-openapi.yml:
+  openapi/airwallex-accounting-accounting-field-values-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
-  openapi/airwallex-beneficiaries-api-openapi.yml:
+  openapi/airwallex-accounting-accounting-fields-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
-  openapi/airwallex-customers-api-openapi.yml:
+  openapi/airwallex-accounting-general-ledger-accounts-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
-  openapi/airwallex-payment-intents-api-openapi.yml:
+  openapi/airwallex-accounting-tax-codes-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
-  openapi/airwallex-payouts-api-openapi.yml:
+  openapi/airwallex-authentication-authentication-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
-  openapi/airwallex-refunds-api-openapi.yml:
+  openapi/airwallex-authentication-embedded-components-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
-  openapi/airwallex-transfers-api-openapi.yml:
+  openapi/airwallex-auto-payments-auto-payments-api-openapi.yml:
+    method: unknown
+    evidence: no authorship recorded
+  openapi/airwallex-billing-billing-checkouts-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-billing-billing-customers-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-billing-billing-transactions-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-billing-coupons-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-billing-credit-notes-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-billing-invoices-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-billing-meters-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-billing-payment-sources-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-billing-prices-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-billing-products-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-billing-subscriptions-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-billing-usage-events-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-checkout-checkout-sessions-api-openapi.yml:
+    method: unknown
+    evidence: no authorship recorded
+  openapi/airwallex-confirmation-letter-confirmation-letter-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-core-resources-balances-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-core-resources-deposits-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-core-resources-direct-debits-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-core-resources-global-accounts-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-core-resources-linked-accounts-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-embedded-finance-accounts-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-embedded-finance-charges-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-embedded-finance-connected-account-transfers-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-embedded-finance-hosted-flows-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-embedded-finance-invitation-links-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-embedded-finance-offboardings-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-embedded-finance-platform-liquidity-programs-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-embedded-finance-platform-reports-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-embedded-finance-psp-settlement-deposits-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-embedded-finance-psp-settlement-intents-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-embedded-finance-psp-settlement-splits-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-finance-financial-reports-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-finance-financial-transactions-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-finance-settlements-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-issuing-authorizations-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-issuing-card-transaction-events-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-issuing-card-transaction-lifecycles-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-issuing-card-transactions-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-issuing-cardholders-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-issuing-cards-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-issuing-config-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-issuing-digital-wallet-tokens-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-issuing-merchant-brands-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-issuing-transaction-disputes-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-issuing-transactions-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-payment-acceptance-config-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-payment-acceptance-conversion-quotes-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-payment-acceptance-customer-balance-transactions-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-payment-acceptance-customers-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-payment-acceptance-customs-declarations-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-payment-acceptance-funds-split-reversals-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-payment-acceptance-funds-splits-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-payment-acceptance-payment-attempts-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-payment-acceptance-payment-consents-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-payment-acceptance-payment-disputes-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-payment-acceptance-payment-intents-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-payment-acceptance-payment-links-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-payment-acceptance-payment-methods-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-payment-acceptance-reference-data-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-payment-acceptance-refunds-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-payment-acceptance-settlement-records-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-payment-acceptance-terminals-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-payouts-batch-transfers-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-payouts-beneficiaries-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-payouts-payers-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-payouts-transfers-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-risk-fraud-feedback-issuing-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-risk-request-for-information-rfi-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-risk-risk-reports-api-openapi.yml:
+    method: unknown
+    evidence: no authorship recorded
+  openapi/airwallex-risk-sellers-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-risk-watchlist-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-security-activity-log-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-simulation-sandbox-only-accounts-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-simulation-sandbox-only-billing-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-simulation-sandbox-only-deposits-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-simulation-sandbox-only-issuing-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-simulation-sandbox-only-linked-accounts-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-simulation-sandbox-only-offboardings-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-simulation-sandbox-only-payment-acceptance-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-simulation-sandbox-only-request-for-information-rfi-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-simulation-sandbox-only-terminal-simulation-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-simulation-sandbox-only-transfers-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-spend-bills-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-spend-expenses-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-spend-purchase-orders-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-spend-reimbursements-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-spend-vendors-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-supporting-services-connected-stores-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-supporting-services-file-service-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-supporting-services-reference-data-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-tax-beneficiary-tax-profiles-api-openapi.yml:
+    method: unknown
+    evidence: no authorship recorded
+  openapi/airwallex-tax-beneficiary-tax-statements-api-openapi.yml:
+    method: unknown
+    evidence: no authorship recorded
+  openapi/airwallex-transactional-fx-conversion-amendments-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-transactional-fx-conversion-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-transactional-fx-quotes-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-transactional-fx-rates-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/airwallex-webhooks-webhooks-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
   overlays/airwallex-authentication-api-overlay.yaml:
@@ -364,29 +674,29 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   postman/airwallex-authentication-api.postman_collection.json:
-    method: derived
-    evidence: openapi/airwallex-authentication-api
+    method: unknown
+    evidence: no authorship recorded
   postman/airwallex-balances-api.postman_collection.json:
-    method: derived
-    evidence: openapi/airwallex-balances-api
+    method: unknown
+    evidence: no authorship recorded
   postman/airwallex-beneficiaries-api.postman_collection.json:
-    method: derived
-    evidence: openapi/airwallex-beneficiaries-api
+    method: unknown
+    evidence: no authorship recorded
   postman/airwallex-customers-api.postman_collection.json:
-    method: derived
-    evidence: openapi/airwallex-customers-api
+    method: unknown
+    evidence: no authorship recorded
   postman/airwallex-payment-intents-api.postman_collection.json:
-    method: derived
-    evidence: openapi/airwallex-payment-intents-api
+    method: unknown
+    evidence: no authorship recorded
   postman/airwallex-payouts-api.postman_collection.json:
-    method: derived
-    evidence: openapi/airwallex-payouts-api
+    method: unknown
+    evidence: no authorship recorded
   postman/airwallex-refunds-api.postman_collection.json:
-    method: derived
-    evidence: openapi/airwallex-refunds-api
+    method: unknown
+    evidence: no authorship recorded
   postman/airwallex-transfers-api.postman_collection.json:
-    method: derived
-    evidence: openapi/airwallex-transfers-api
+    method: unknown
+    evidence: no authorship recorded
   price-history/airwallex-price-history.yml:
     method: derived
     evidence: declared in the artifact
@@ -419,6 +729,9 @@ artifacts:
     evidence: declared in the artifact
   skills/_index.yml:
     method: searched
+    evidence: declared in the artifact
+  skills/airwallex-agent-fx-quote-over-mcp.md:
+    method: derived
     evidence: declared in the artifact
   skills/airwallex-agentos-awx-best-practices.md:
     method: unknown
@@ -459,6 +772,9 @@ artifacts:
   vocabulary/airwallex-vocabulary.yaml:
     method: unknown
     evidence: no authorship recorded
+  well-known/airwallex-api-onboarding.json:
+    method: derived
+    evidence: declared in the artifact
   well-known/airwallex-mcp-oauth-authorization-server.json:
     method: unknown
     evidence: no authorship recorded
